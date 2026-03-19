@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<!DOCTYPE properties SYSTEM 'http://java.sun.com/dtd/properties.dtd'>
+
+<properties>
+
+    <!-- Web / API port (Railway sets PORT env var) -->
+    <entry key='web.port'>__PORT__</entry>
+    <entry key='web.address'>0.0.0.0</entry>
+
+    <!-- Database -->
+    <entry key='database.driver'>__DB_DRIVER__</entry>
+    <entry key='database.url'>__DB_URL__</entry>
+    <entry key='database.user'>__DB_USER__</entry>
+    <entry key='database.password'>__DB_PASSWORD__</entry>
+
+    <!-- Logging -->
+    <entry key='logger.enable'>true</entry>
+    <entry key='logger.level'>info</entry>
+    <entry key='logger.console'>true</entry>
+
+    <!-- API token auth -->
+    <entry key='api.token.enabled'>true</entry>
+
+    <!-- Device protocols -->
+    <entry key='osmand.port'>5055</entry>
+    <entry key='teltonika.port'>5027</entry>
+    <entry key='concox.port'>5068</entry>
+    <entry key='gps103.port'>5001</entry>
+    <entry key='h02.port'>5013</entry>
+    <entry key='gt06.port'>5023</entry>
+
+</properties>
